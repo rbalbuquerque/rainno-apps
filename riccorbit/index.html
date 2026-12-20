@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiccOrbit – Ham satellite passes for Wear OS</title>
+<meta name="description" content="Amateur-radio satellite passes, antenna pointing and Doppler-corrected frequencies on your Wear OS watch.">
+<style>
+  :root { --bg:#07090c; --line:#222831; --txt:#e8ecf0; --dim:#8a93a0; --c:#3fd8ff; --g:#3cff7a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.6 system-ui, -apple-system, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:56px 22px 72px; }
+  h1 { font-size:clamp(34px, 6vw, 54px); line-height:1.05; margin:0 0 14px; letter-spacing:-0.02em; }
+  h1 span { color:var(--c); }
+  .lead { font-size:19px; color:var(--dim); max-width:620px; margin:0 0 36px; }
+  .shots { display:flex; gap:18px; overflow-x:auto; padding:8px 2px 18px; scroll-snap-type:x mandatory; }
+  .shots img { width:200px; height:200px; border-radius:50%; border:3px solid var(--line); flex:none; scroll-snap-align:start; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:0.08em; color:var(--g); margin:44px 0 10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:8px 40px; }
+  .grid p { margin:0 0 14px; color:var(--dim); } .grid b { color:var(--txt); display:block; }
+  footer { border-top:1px solid var(--line); margin-top:56px; padding-top:20px; color:var(--dim); font-size:14px; display:flex; gap:24px; flex-wrap:wrap; }
+  a { color:var(--c); }
+</style>
+</head>
+<body>
+<main>
+<h1>Ricc<span>Orbit</span></h1>
+<p class="lead">Amateur-radio satellite operation on your wrist. Passes, antenna pointing and Doppler-corrected frequencies on Wear OS, built for the field: big numbers you can read with a radio in one hand and an antenna in the other.</p>
+
+<div class="shots">
+  <img src="img/1.png" alt="Upcoming passes with countdown">
+  <img src="img/2.png" alt="Sky plot of the current pass">
+  <img src="img/3.png" alt="Antenna pointing with the watch compass">
+  <img src="img/4.png" alt="Doppler-corrected frequency">
+  <img src="img/5.png" alt="Satellite alert list">
+</div>
+
+<h2>What it does</h2>
+<div class="grid">
+  <p><b>Upcoming passes</b>Countdown to AOS, max elevation and direction, with vibrating alerts before each pass of the satellites you pick. Tile and watch-face complication included.</p>
+  <p><b>Pass view</b>Sky plot with the track, current position, azimuth and elevation. Tap to switch between north-up and compass view.</p>
+  <p><b>Pointing</b>The watch compass and tilt guide your antenna onto the satellite, using the 12 or 3 o'clock edge as reference. It vibrates when you're on target.</p>
+  <p><b>Doppler</b>Live corrected downlink and pre-compensated uplink, kHz shift, pass curve, HT value rounded to 5 kHz and CTCSS tone. Turn the bezel to switch channels.</p>
+  <p><b>Works offline</b>Orbits computed on the watch with SGP4. Orbital data refreshes from CelesTrak every 6 hours.</p>
+  <p><b>Private</b>No ads, no account, no tracking. Your location never leaves the watch.</p>
+</div>
+
+<footer>
+  <span>© 2026 Rainno</span>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="mailto:apps@rainno.net">apps@rainno.net</a>
+</footer>
+</main>
+</body>
+</html>
