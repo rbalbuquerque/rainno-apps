@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "rev": 20261223,
+ "sats": [
+  {"id": 25544, "name": "ISS", "on": true, "ch": [
+    {"en": "Voice ↓ downlink", "pt": "Voz ↓ downlink", "mhz": 145.8},
+    {"en": "Voice ↑ uplink", "pt": "Voz ↑ uplink", "mhz": 144.49, "tx": true},
+    {"en": "Repeater ↓", "pt": "Repetidor ↓", "mhz": 437.8},
+    {"en": "Repeater ↑", "pt": "Repetidor ↑", "mhz": 145.99, "tx": true, "tone": "67.0"},
+    {"en": "APRS ↓", "mhz": 437.825},
+    {"en": "APRS ↑", "mhz": 437.825, "tx": true}
+  ]},
+  {"id": 27607, "name": "SO-50", "on": true, "ch": [
+    {"en": "FM ↓ downlink", "mhz": 436.795},
+    {"en": "FM ↑ uplink", "mhz": 145.85, "tx": true, "tone": "67.0"}
+  ]},
+  {"id": 43678, "name": "PO-101", "on": true, "ch": [
+    {"en": "FM ↓ downlink", "mhz": 145.9},
+    {"en": "FM ↑ uplink", "mhz": 437.5, "tx": true, "tone": "141.3"}
+  ]},
+  {"id": 44909, "name": "RS-44", "on": true, "ch": [
+    {"en": "Transp. ↓ center", "pt": "Transp. ↓ centro", "mhz": 435.64, "fm": false},
+    {"en": "Transp. ↑ center", "pt": "Transp. ↑ centro", "mhz": 145.965, "tx": true, "fm": false},
+    {"en": "Beacon CW", "mhz": 435.605, "fm": false}
+  ]},
+  {"id": 24278, "name": "FO-29", "on": true, "ch": [
+    {"en": "Transp. ↓ center", "pt": "Transp. ↓ centro", "mhz": 435.85, "fm": false},
+    {"en": "Transp. ↑ center", "pt": "Transp. ↑ centro", "mhz": 145.95, "tx": true, "fm": false},
+    {"en": "Beacon CW", "mhz": 435.795, "fm": false}
+  ]},
+  {"id": 7530, "name": "AO-7", "on": false, "ch": [
+    {"en": "Mode B ↓ center", "pt": "Modo B ↓ centro", "mhz": 145.95, "fm": false},
+    {"en": "Mode B ↑ center", "pt": "Modo B ↑ centro", "mhz": 432.15, "tx": true, "fm": false},
+    {"en": "Beacon", "mhz": 145.9775, "fm": false}
+  ]},
+  {"id": 43017, "name": "AO-91", "on": false, "ch": [
+    {"en": "FM ↓ downlink", "mhz": 145.96},
+    {"en": "FM ↑ uplink", "mhz": 435.25, "tx": true, "tone": "67.0"}
+  ]},
+  {"id": 39444, "name": "AO-73", "on": false, "ch": [
+    {"en": "Transp. ↓ center", "pt": "Transp. ↓ centro", "mhz": 145.96, "fm": false},
+    {"en": "Transp. ↑ center", "pt": "Transp. ↑ centro", "mhz": 435.14, "tx": true, "fm": false},
+    {"en": "BPSK telemetry", "pt": "Telemetria BPSK", "mhz": 145.935, "fm": false}
+  ]},
+  {"id": 61781, "name": "AO-123", "on": true, "ch": [
+    {"en": "FM ↓ downlink", "mhz": 435.4},
+    {"en": "FM ↑ uplink", "mhz": 145.85, "tx": true, "tone": "67.0"},
+    {"en": "SSDV", "mhz": 436.21}
+  ]},
+  {"id": 40931, "name": "IO-86", "on": true, "tle": "satnogs", "ch": [
+    {"en": "FM ↓ downlink", "mhz": 435.88},
+    {"en": "FM ↑ uplink", "mhz": 145.88, "tx": true, "tone": "88.5"},
+    {"en": "APRS", "mhz": 145.825}
+  ]},
+  {"id": 67291, "name": "RS95S", "on": true, "ch": [
+    {"en": "FM / SSTV ↓", "mhz": 436.95},
+    {"en": "FM ↑ uplink", "mhz": 145.92, "tx": true, "tone": "67.0"}
+  ]},
+  {"id": 57172, "name": "UMKA-1", "on": true, "ch": [
+    {"en": "SSTV", "mhz": 437.625}
+  ]},
+  {"id": 57203, "name": "UTMN-2", "on": true, "ch": [
+    {"en": "SSTV", "mhz": 436.125},
+    {"en": "Telemetry", "pt": "Telemetria", "mhz": 435.68}
+  ]},
+  {"id": 67279, "name": "HC1PX", "on": true, "ch": [
+    {"en": "SSTV", "mhz": 437.05},
+    {"en": "Telemetry", "pt": "Telemetria", "mhz": 435.75}
+  ]},
+  {"id": 59112, "name": "SONATE-2", "on": true, "ch": [
+    {"en": "SSTV", "mhz": 145.88},
+    {"en": "APRS", "mhz": 145.825},
+    {"en": "Beacon CW", "mhz": 145.84, "fm": false},
+    {"en": "Telemetry", "pt": "Telemetria", "mhz": 437.025}
+  ]}
+ ]
+}
