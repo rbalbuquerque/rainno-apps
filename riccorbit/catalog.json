@@ -1,6 +1,6 @@
 {
  "format": 1,
- "rev": 20261224,
+ "rev": 20261225,
  "sats": [
   {"id": 25544, "name": "ISS", "on": true, "ch": [
     {"en": "Voice ↓ downlink", "pt": "Voz ↓ downlink", "mhz": 145.8},
@@ -57,7 +57,7 @@
     {"en": "FM / SSTV ↓", "mhz": 436.95},
     {"en": "FM ↑ uplink", "mhz": 145.92, "tx": true, "tone": "67.0"}
   ]},
-  {"id": 57172, "name": "UMKA-1", "on": true, "ch": [
+  {"id": 57172, "name": "RS40S", "on": true, "ch": [
     {"en": "SSTV", "mhz": 437.625}
   ]},
   {"id": 57203, "name": "UTMN-2", "on": true, "ch": [
