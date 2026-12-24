@@ -1,6 +1,6 @@
 {
  "format": 1,
- "rev": 20261223,
+ "rev": 20261224,
  "sats": [
   {"id": 25544, "name": "ISS", "on": true, "ch": [
     {"en": "Voice ↓ downlink", "pt": "Voz ↓ downlink", "mhz": 145.8},
@@ -8,7 +8,8 @@
     {"en": "Repeater ↓", "pt": "Repetidor ↓", "mhz": 437.8},
     {"en": "Repeater ↑", "pt": "Repetidor ↑", "mhz": 145.99, "tx": true, "tone": "67.0"},
     {"en": "APRS ↓", "mhz": 437.825},
-    {"en": "APRS ↑", "mhz": 437.825, "tx": true}
+    {"en": "APRS ↑", "mhz": 437.825, "tx": true},
+    {"en": "SSTV", "mhz": 437.55}
   ]},
   {"id": 27607, "name": "SO-50", "on": true, "ch": [
     {"en": "FM ↓ downlink", "mhz": 436.795},
